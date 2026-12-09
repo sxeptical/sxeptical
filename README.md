@@ -1,5 +1,3 @@
-[Hello](https://sxeptical.me/)
-
 
 
 ![](https://github.com/sxeptical/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
